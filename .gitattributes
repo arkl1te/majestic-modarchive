@@ -1,0 +1,4 @@
+# Shell scripts and the lock file are read by bash, which chokes on CRLF: keep
+# them LF even with core.autocrlf on Windows (as GitHub's Windows runners have it).
+*.sh   text eol=lf
+*.lock text eol=lf

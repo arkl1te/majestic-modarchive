@@ -1,0 +1,6 @@
+# name url commit [paths]: fetched by build.sh into vendor/<name>, at that commit.
+# majestic: Majestic Media Player, its sdk/ alone (the plugin interface's Nim side); not
+#   fetched when this folder is the player's plugins/modarchive (the player's own is used).
+# zippy: zip archives (The Mod Archive's downloads), the version the player pins.
+majestic https://github.com/arkl1te/majestic-media-player d96d306c29fb3d96ccc8a65d857e2f8975106e20 /sdk/
+zippy    https://github.com/guzba/zippy a99f6a7d8a8e3e0213b3cad0daf0ea974bf58e3f

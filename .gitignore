@@ -1,0 +1,8 @@
+# Fetched and built by build.sh
+/vendor/
+/dist/
+/modarchive.so
+/*.dll
+/*.lib
+/*.exp
+*.pdb
